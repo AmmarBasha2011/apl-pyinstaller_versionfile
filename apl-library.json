@@ -1,0 +1,20 @@
+{
+  "name": "pyinstaller_versionfile",
+  "package": "pyinstaller_versionfile",
+  "version": "1.0.0",
+  "title": "مكتبة pyinstaller_versionfile — مكتبة pyinstaller_versionfile للغة APL للغة APL",
+  "description": "مكتبة pyinstaller_versionfile للغة APL. كلمات عربية للغة APL تلف حزمة pyinstaller_versionfile.",
+  "entry": "pyinstaller_versionfile_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyinstaller_versionfile"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyinstaller_versionfile"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyinstaller_versionfile"
+}
