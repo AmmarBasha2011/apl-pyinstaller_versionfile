@@ -3,7 +3,7 @@
  "package": "pyinstaller_versionfile",
  "version": "1.0.0",
  "title": "مكتبة pyinstaller_versionfile للغة APL",
- "description": "مكتبة pyinstaller_versionfile للغة APL. كلمات عربية للغة APL تلف حزمة pyinstaller_versionfile.",
+ "description": "إنشاء ملف إصدار لتطبيقات ويندوز بأسماء عربية: البيانات الوصفية والبناء.",
  "entry": "pyinstaller_versionfile_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
